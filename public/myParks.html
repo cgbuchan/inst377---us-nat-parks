@@ -6,9 +6,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Park Passport - My Parks</title>
 
-    <!-- <script src="Customers.js" defer></script> -->
-
     <link rel="stylesheet" href="index.css" />
+    <script src="myParks.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   </head>
 
   <body>
@@ -18,15 +18,25 @@
     <nav>
       <ul>
         <li>
-          <a href="index.html">Park Passport</a>
+          <a href="index.html">Home</a>
         </li>
         <li>
           <a href="myParks.html">My Parks</a>
         </li>
         <li>
-          <a href="about.html">About</a>
+          <a href="parkPassport.html">Park Passport</a>
         </li>
       </ul>
     </nav>
+
+    <div id="progress">
+      <canvas id="progressChart"></canvas>
+    </div>
+
+    <h2 id="myparks_h2">My Wishlisted</h2>
+    <div id="wishlist_parks"></div>
+
+    <h2 id="myparks_h2">Parks I've Visited</h2>
+    <div id="visited_parks"></div>
   </body>
 </html>

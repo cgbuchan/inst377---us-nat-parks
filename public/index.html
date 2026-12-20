@@ -1,21 +1,12 @@
 <!doctype html>
 <html>
-  <!-- Home Page -->
+  <!-- About Page -->
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Park Passport</title>
 
-    <!-- <script src="Customers.js" defer></script> -->
-
     <link rel="stylesheet" href="index.css" />
-
-    <!-- From amCharts -->
-    <script src="https://cdn.amcharts.com/lib/5/index.js"></script>
-    <script src="https://cdn.amcharts.com/lib/5/map.js"></script>
-    <script src="https://cdn.amcharts.com/lib/5/plugins/json.js"></script>
-    <script src="https://cdn.amcharts.com/lib/5/element.js"></script>
-    <script src="https://cdn.amcharts.com/lib/5/geodata/usaLow.js"></script>
   </head>
 
   <body>
@@ -25,107 +16,65 @@
     <nav>
       <ul>
         <li>
-          <a href="index.html">Park Passport</a>
+          <a href="index.html">Home</a>
         </li>
         <li>
           <a href="myParks.html">My Parks</a>
         </li>
         <li>
-          <a href="about.html">About</a>
+          <a href="parkPassport.html">Park Passport</a>
         </li>
       </ul>
     </nav>
 
-    <!-- This chart was created with Chart Maker by amCharts https://live.amcharts.com -->
-    <div>
-      <am5-chart id="chart" style="height: 500px"></am5-chart>
-      <script>
-        document.getElementById("chart").config = {
-          type: "MapChart",
-          settings: {
-            projectionName: "geoAlbersUsa",
-            panX: "none",
-            panY: "none",
-            wheelX: "none",
-            wheelY: "none",
-            pinchZoom: false,
-            autoHome: true,
-            autoAppear: true,
-            maxPanOut: 0,
-            focusable: true,
-            ariaSummary: true,
-            ariaLabel:
-              "Map. Tab to the areas, then use the up and down arrow keys to move between them.",
-            layout: {
-              type: "VerticalLayout",
-            },
-          },
-          properties: {
-            series: ["#series-0"],
-          },
-          refs: [
-            {
-              "data-0": [],
-            },
-            {
-              "series-0": {
-                type: "MapPolygonSeries",
-                settings: {
-                  name: "States",
-                  geoJSON: "am5geodata_usaLow",
-                  autoAppear: true,
-                },
-                properties: {
-                  mapPolygons: {
-                    properties: {
-                      template: {
-                        settings: {
-                          fill: { type: "Color", value: "#5E6738" },
-                          stroke: { type: "Color", value: "#FFFFFF" },
-                          strokeWidth: 2,
-                          focusable: true,
-                          focusableGroup: "States",
-                          ariaLabel: "{name}",
-                          hoverOnFocus: true,
-                          interactive: true,
-                        },
-                        states: [
-                          {
-                            key: "hover",
-                            settings: {
-                              fill: { type: "Color", value: "#8B4720" },
-                            },
-                          },
-                        ],
-                      },
-                    },
-                  },
-                },
-              },
-            },
-          ],
-        };
-      </script>
-    </div>
+    <h2 id="about_h2">About</h2>
 
-    <!--
-    <form
-      onsubmit="
-        createCustomer();
-        return false;
-      "
-    >
-      <label for="firstName">First Name:</label>
-      <input type="text" id="firstName" required />
-      <br />
-      <label for="lastName">Last Name:</label>
-      <input type="text" id="lastName" required />
-      <br />
-      <label for="state">State:</label>
-      <input type="text" id="state" maxlength="2" required />
-      <br />
-      <br />
-      <input type="submit" name="Add Customer" />
-    </form>-->
+    <p>
+      Park Passport helps you discover, track, and plan visits to America's
+      national parks. Some parks get far more attention than others, and it's
+      easy to overlook the lesser-known ones. Park Passport puts every national
+      park on one map, so you can explore them all and keep track of where
+      you've been and where you want to go next.
+    </p>
+
+    <h3 id="about_h2">How It Works</h3>
+
+    <p>
+      <strong id="about_h2">Park Passport (Map):</strong> Every national park
+      appears as a pin on the U.S. map. Hover over a pin to see the park's name,
+      and click it to see the park's address, a short description, and a link to
+      its official National Park Service page.
+    </p>
+
+    <p>Under each park's details are three buttons:</p>
+    <ul>
+      <li>
+        <strong id="about_h2">Visited</strong>: mark a park you've already been
+        to. Its pin turns <span class="pin-green">green</span>.
+      </li>
+      <li>
+        <strong id="about_h2">Wishlist</strong>: save a park you'd like to
+        visit. Its pin turns <span class="pin-blue">blue</span>.
+      </li>
+      <li>
+        <strong id="about_h2">Reset</strong>: remove a park from both lists. Its
+        pin goes back to <span class="pin-gold">gold</span>.
+      </li>
+    </ul>
+
+    <p>
+      <strong id="about_h2">My Parks:</strong> See all your saved parks in one
+      place. The progress bar shows how many national parks you've visited so
+      far, followed by a table of the parks you've visited and a table of the
+      parks on your wishlist, with each park's address and website.
+    </p>
+
+    <h3 id="about_h2">Where the Data Comes From</h3>
+
+    <p>
+      All park information, including names, locations, descriptions, and
+      addresses, comes directly from the National Park Service API, so it stays
+      accurate and up to date.
+    </p>
   </body>
 </html>

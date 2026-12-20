@@ -4,7 +4,7 @@ body {
 }
 
 h1 {
-  color: #8b4720; /*Fix*/
+  color: #8b4720;
 }
 
 nav {
@@ -34,3 +34,86 @@ nav {
     background: #8b4720;
   }
 }
+
+/* index Page */
+#about_h2 {
+  color: #8b4720;
+}
+
+li::marker {
+  color: #8b4720;
+}
+
+/* The color words match the pin colors */
+.pin-green {
+  color: #007a53;
+  font-weight: bold;
+}
+
+.pin-blue {
+  color: #004b87;
+  font-weight: bold;
+}
+
+.pin-gold {
+  color: #b58500;
+  font-weight: bold;
+}
+
+/* myParks Page */
+#progress {
+  max-width: 600px;
+  height: 70px;
+  margin: 10px auto 0;
+}
+
+#myparks_h2 {
+  color: #8b4720;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+  text-align: center;
+}
+
+table {
+  border-collapse: collapse;
+  margin: 0 auto 30px;
+
+  & th,
+  & td {
+    border: 1px solid #cbc4bc;
+    padding: 8px 14px;
+    text-align: left;
+  }
+
+  & th {
+    background-color: #5e6738;
+    color: #ffffff;
+  }
+}
+
+#visited-list,
+#wishlist-list {
+  text-align: center;
+}
+
+/* Park Passport Page */
+#parkspassport_h2 {
+  color: #8b4720;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 10px;
+  text-align: center;
+}
+
+#mapdiv {
+  width: 100%;
+  height: 500px;
+}
+
+/* If I want to style my buttons
+.popup-buttons {
+  
+} */

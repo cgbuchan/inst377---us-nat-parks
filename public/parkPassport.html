@@ -1,0 +1,42 @@
+<!doctype html>
+<html>
+  <!-- Home Page -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Park Passport - Map</title>
+
+    <link rel="stylesheet" href="index.css" />
+    <script src="map.js" defer></script>
+
+    <!-- From amCharts -->
+    <script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/map.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/geodata/usaLow.js"></script>
+  </head>
+
+  <body>
+    <h1>Park Passport - US National Parks</h1>
+
+    <!-- Global Navigation -->
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="myParks.html">My Parks</a>
+        </li>
+        <li>
+          <a href="parkPassport.html">Park Passport</a>
+        </li>
+      </ul>
+    </nav>
+
+    <h2 id="parkspassport_h2">- Click A Park Pin To See Its Details -</h2>
+
+    <!-- This chart was created with Chart Maker by amCharts https://live.amcharts.com -->
+    <div id="mapdiv"></div>
+    <div id="park-info"></div>
+  </body>
+</html>
