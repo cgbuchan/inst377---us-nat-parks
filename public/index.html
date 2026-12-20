@@ -1,0 +1,131 @@
+<!doctype html>
+<html>
+  <!-- Home Page -->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Park Passport</title>
+
+    <!-- <script src="Customers.js" defer></script> -->
+
+    <link rel="stylesheet" href="index.css" />
+
+    <!-- From amCharts -->
+    <script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/map.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/plugins/json.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/element.js"></script>
+    <script src="https://cdn.amcharts.com/lib/5/geodata/usaLow.js"></script>
+  </head>
+
+  <body>
+    <h1>Welcome to Park Passport</h1>
+
+    <!-- Global Navigation -->
+    <nav>
+      <ul>
+        <li>
+          <a href="index.html">Park Passport</a>
+        </li>
+        <li>
+          <a href="myParks.html">My Parks</a>
+        </li>
+        <li>
+          <a href="about.html">About</a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- This chart was created with Chart Maker by amCharts https://live.amcharts.com -->
+    <div>
+      <am5-chart id="chart" style="height: 500px"></am5-chart>
+      <script>
+        document.getElementById("chart").config = {
+          type: "MapChart",
+          settings: {
+            projectionName: "geoAlbersUsa",
+            panX: "none",
+            panY: "none",
+            wheelX: "none",
+            wheelY: "none",
+            pinchZoom: false,
+            autoHome: true,
+            autoAppear: true,
+            maxPanOut: 0,
+            focusable: true,
+            ariaSummary: true,
+            ariaLabel:
+              "Map. Tab to the areas, then use the up and down arrow keys to move between them.",
+            layout: {
+              type: "VerticalLayout",
+            },
+          },
+          properties: {
+            series: ["#series-0"],
+          },
+          refs: [
+            {
+              "data-0": [],
+            },
+            {
+              "series-0": {
+                type: "MapPolygonSeries",
+                settings: {
+                  name: "States",
+                  geoJSON: "am5geodata_usaLow",
+                  autoAppear: true,
+                },
+                properties: {
+                  mapPolygons: {
+                    properties: {
+                      template: {
+                        settings: {
+                          fill: { type: "Color", value: "#5E6738" },
+                          stroke: { type: "Color", value: "#FFFFFF" },
+                          strokeWidth: 2,
+                          focusable: true,
+                          focusableGroup: "States",
+                          ariaLabel: "{name}",
+                          hoverOnFocus: true,
+                          interactive: true,
+                        },
+                        states: [
+                          {
+                            key: "hover",
+                            settings: {
+                              fill: { type: "Color", value: "#8B4720" },
+                            },
+                          },
+                        ],
+                      },
+                    },
+                  },
+                },
+              },
+            },
+          ],
+        };
+      </script>
+    </div>
+
+    <!--
+    <form
+      onsubmit="
+        createCustomer();
+        return false;
+      "
+    >
+      <label for="firstName">First Name:</label>
+      <input type="text" id="firstName" required />
+      <br />
+      <label for="lastName">Last Name:</label>
+      <input type="text" id="lastName" required />
+      <br />
+      <label for="state">State:</label>
+      <input type="text" id="state" maxlength="2" required />
+      <br />
+      <br />
+      <input type="submit" name="Add Customer" />
+    </form>-->
+  </body>
+</html>
